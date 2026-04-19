@@ -5,7 +5,7 @@ A reproducible benchmarking study for binary breast cancer classification using 
 **Course:** CS465 Machine Learning | Section 1190  
 **Instructor:** Dr. Sahar Zishan  
 **Students:** Asayil Al Luhib (222410382) · Fajer Alkhamash (221410091)  
-**Institution:** King Faisal University, Al-Ahsa, Saudi Arabia
+**Institution:** Prince Sultan University , Al-Riyadh Saudi Arabia
 
 ---
 
